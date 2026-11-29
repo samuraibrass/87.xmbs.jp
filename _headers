@@ -1,0 +1,217 @@
+# Netlify response headers for the legacy HTML archive.
+
+/bo2.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/bo_drm.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/bo_guide.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/bo_put.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/bo_res.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/bo_view.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/bookmark.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/ent_ins_d.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/ent_sub_d.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-138915-ch.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-138916-ch.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-15459-b3.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-15459-bbs_entryr.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-15459-br3.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-15459-br_res.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-15459-br_serch3.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-15459-r3.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-155313-ch.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-2095-bo.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-22693-ac.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-22693-al_entry.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-25447-ac.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-25447-al_entry.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-25447-pb2_res.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-25447-pb2_resentry.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27342-d.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27342-d_res.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27342-d_res2.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27342-d_resentry.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27548-d2.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27548-d_res.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27548-d_res2.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27548-d_resentry.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27549-d2.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27549-d_res.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27549-d_res2.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27549-d_resentry.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27891-d.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27891-d_res.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27891-d_res2.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-27891-d_resentry.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-28268-ab.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-28268-al_entry.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-28331-d2.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-28331-d_res.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-28331-d_res2.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-28331-d_resentry.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-28372-d3.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-35479-l.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-5531-v.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-59172-pr.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-59173-pr.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-60377-pr.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-60922-pr.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi-m.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kiri2.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kiri_bbs.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/kiri_resentry.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/login.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/mailto2.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/pb.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/pb2.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/pwgetx.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/read_book.php@*
+  Content-Type: text/html; charset=Shift_JIS
+
+/_ppic_/805/73d75c.gif.html
+  Content-Type: text/html; charset=Shift_JIS
+
+/_ppic_/805/73d75c.gif
+  Content-Type: text/html; charset=Shift_JIS
+
+/idgetx.php.html
+  Content-Type: text/html; charset=Shift_JIS
+
+/idgetx.php
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi/index.html
+  Content-Type: text/html; charset=Shift_JIS
+
+/kenhamajikimoi/
+  Content-Type: text/html; charset=Shift_JIS
+
+/robots.txt.html
+  Content-Type: text/html; charset=Shift_JIS
+
+/robots.txt
+  Content-Type: text/html; charset=Shift_JIS
